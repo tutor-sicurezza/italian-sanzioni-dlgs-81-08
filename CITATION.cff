@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "italian-sanzioni-dlgs-81-08: dataset strutturato delle sanzioni del Testo Unico Sicurezza sul Lavoro (D.Lgs 81/2008)"
+message: "Se usi questo dataset, cita come indicato."
+type: dataset
+authors:
+  - name: "123Formazione"
+    website: "https://123formazione.com"
+repository-code: "https://github.com/tutor-sicurezza/italian-sanzioni-dlgs-81-08"
+url: "https://github.com/tutor-sicurezza/italian-sanzioni-dlgs-81-08"
+abstract: >
+  Dataset strutturato e citabile delle sanzioni penali e amministrative del
+  Decreto legislativo 9 aprile 2008 n. 81 (Testo Unico Sicurezza sul Lavoro).
+  Copre il Titolo XII (artt. 55-60) e le sanzioni speciali cross-Titoli con
+  importi rivalutati ex art. 306 c. 4-bis e indicazione dell oblabilita
+  ex D.Lgs 758/94.
+keywords:
+  - italy
+  - workplace-safety
+  - dlgs-81-08
+  - sanzioni
+  - legal-tech
+  - open-data
+license: CC-BY-SA-4.0
+version: 1.0.0
+date-released: 2026-06-23
